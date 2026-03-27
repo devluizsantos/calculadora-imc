@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-smoothing: grayscale;
+    color: #EBEBEB;
+    font-family: 'Rubik';
+}
+
+body {
+    height: 100dvh;
+    width: 100dvw;
+    background: linear-gradient(180deg, #6FCF97 0%, #56CC85 100%);
+    
+    display: grid;
+    place-content: center;
+}
+
+h1 {
+    width: 100%;
+    padding: 20px;
+    border-bottom: 2px solid #EBEBEB;
+    text-align: center;
+    font-size: 26px;
+}
+
+label{
+    font-size: 18px;
+}
+
+#main-container {
+    width: 356px;
+    height: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: #1f2923;
+    box-shadow: 
+    0px 4px 4px rgba(0, 0, 0, 0.25),
+    0px 188px 52px rgba(0, 0, 0, 0.01),
+    0px 120px 48px rgba(0, 0, 0, 0.04),
+    0px 68px 41px rgba(0, 0, 0, 0.15),
+    0px 30px 30px rgba(0, 0, 0, 0.26),
+    0px 8px 17px rgba(0, 0, 0, 0.29),
+    inset 0px 6px 8px rgba(255, 255, 255, 10%),
+    inset 0px -4px 5px rgba(0, 0, 0, 0.22);
+
+    border-radius: 48px;
+}
+
+.info {
+    width: 100%;
+    padding: 5px 25px;
+    flex-direction: row;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button {
+    border: none;
+    background-color: #56CC85;
+    border-radius: 5px;
+    color: #1f2923;
+    padding: 5px;
+    
+}
+
+button:hover{
+    background-color: #6FCF97;
+}
+
+button:active{
+    background-color: #56CC85;
+    transform: scale(0.95);
+}
+
+#infos {
+    width: 100%;
+    padding: 20px 0px;
+}
+
+input{
+    background-color: #56CC85;
+    border: none;
+    border-radius: 8px;
+    padding: 8px;
+    color: #1f2923;
+}
+
+#display {
+    background-color: #56CC85;
+    display: flex;
+    align-items: center;
+    width: 316px;
+    height: 100px;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+span{
+    display: block;
+    padding: 20px;
+    color:#1f2923
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}

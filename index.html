@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora IMC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+<body>
+    <div id="main-container">
+        <h1>Calculadora IMC</h1>
+        <div id="infos">
+            <div class="info">
+                <label>Nome:</label>
+                <input type="text" id="name" autocomplete="off">
+            </div>
+            <div class="info">
+                <label>Altura (cm):</label>
+                <input type="number" id="height">
+            </div>
+            <div class="info">
+                <label>Peso:</label>
+                <input type="number" id="weight">
+            </div>
+        </div>
+
+        <button onclick="imc()">Calcular</button>
+        <div id="display">
+            <span id="output"></span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
